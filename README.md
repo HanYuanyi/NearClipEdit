@@ -19,7 +19,7 @@ Drop `NearClipEdit.dll` into `BepInEx/plugins/`.
 | `Near clip plane` | 0.001 | range 0.001 ~ 1.0. Default 0.001 is the closest. 0.01 ~ 0.05 is more conservative |
 | `Koikatu.exe` | on | enabled in the base game |
 | `KoikatuVR.exe` | off | enabled in the base game's VR launcher |
-| `CharaStudio.exe` | off | enabled in Studio |
+| `CharaStudio.exe` | off | Works in Studio. Studio already has a plugin called StudioSceneSettings that controls the near clip plane, and it can be saved with the scene card. However, its minimum value is only 0.01. I've modified it so it can go as low as 0.001. Those who need it can download the modified StudioSceneSettings. Therefore, this feature is disabled by default. |
 
 - The KoikatuVR plugin already has a near clip setting, so it's off by default there
 - CharaStudio already has a plugin for this, so it's off by default there too
@@ -59,7 +59,7 @@ MIT, see `LICENSE`.
 | `Near clip plane` | 0.001 | 范围 0.001 ~ 1.0。默认 0.001 最贴近，0.01 ~ 0.05 更保守 |
 | `Koikatu.exe` | 开 | 在游戏本体里生效 |
 | `KoikatuVR.exe` | 关 | 在本体 VR 启动器里生效 |
-| `CharaStudio.exe` | 关 | 在工作室里生效 |
+| `CharaStudio.exe` | 关 | 在工作室里生效 工作室里已经有了一个叫StudioSceneSettings的插件控制near clip plane 并且可以随场景卡保存 但它的最低值只有0.01 我魔改成了可以最低0.001 有需要的可以下载魔改的StudioSceneSettings 所以这个默认关闭 |
 
 - KoikatuVR插件已经有修改近裁剪值的功能，默认关闭
 - CharaStudio那边已经有修改裁剪值的插件，默认关闭
